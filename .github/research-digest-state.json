@@ -13,6 +13,13 @@
     "times_seen": 1,
     "title": "Iran War passes 8-month mark. Here\u2019s a timeline of major events https://www.byteseu.com/2501886/ Data Visualization Jour"
   },
+  "https://bsky.app/profile/gracienlucy.bsky.social/post/3n2w76gqp5c25": {
+    "first_seen": "2026-11-23",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Explore an interactive timeline of the world's biggest data breaches and hacks. . informationisbeautiful.net/visualizati"
+  },
   "https://bsky.app/profile/insideukraine.bsky.social/post/3mx667octq22s": {
     "first_seen": "2026-10-19",
     "last_score": 38.0,
@@ -128,6 +135,13 @@
   "https://bsky.app/profile/insideukraine.bsky.social/post/3n2filwajl22k": {
     "first_seen": "2026-11-16",
     "last_score": 27.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied reg"
+  },
+  "https://bsky.app/profile/insideukraine.bsky.social/post/3n2ib3q62is2w": {
+    "first_seen": "2026-11-23",
+    "last_score": 8.0,
     "status": "new",
     "times_seen": 1,
     "title": "Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied reg"
@@ -279,6 +293,13 @@
     "times_seen": 1,
     "title": "Radial Timeline 770 Just Turned Its Timeline Into a More Powerful Writing Workspace + Video A major upgrade makes Radial"
   },
+  "https://bsky.app/profile/undercodenews.bsky.social/post/3n2ttvdwcp223": {
+    "first_seen": "2026-11-23",
+    "last_score": 2.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Radial Timeline 810 Just Changed How Writers Build, Organize, and Publish Their Books + Video A Major Upgrade for Author"
+  },
   "https://fosstodon.org/@nrennie/117587483683026543": {
     "first_seen": "2026-11-09",
     "last_score": 3.0,
@@ -307,6 +328,13 @@
     "times_seen": 1,
     "title": "GjjvdBurg/labella.py"
   },
+  "https://github.com/IvanHerreraCasas/dynamic_timeline": {
+    "first_seen": "2026-11-23",
+    "last_score": 1.4,
+    "status": "new",
+    "times_seen": 1,
+    "title": "IvanHerreraCasas/dynamic_timeline"
+  },
   "https://github.com/JerryZLiu/Dayflow": {
     "first_seen": "2026-11-02",
     "last_score": 736.8,
@@ -327,6 +355,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "RyanFitzgerald/devportfolio"
+  },
+  "https://github.com/aNNiMON/obsidian-timelive": {
+    "first_seen": "2026-11-23",
+    "last_score": 1.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "aNNiMON/obsidian-timelive"
   },
   "https://github.com/academic/awesome-datascience": {
     "first_seen": "2026-10-26",
@@ -404,6 +439,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "directus/directus"
+  },
+  "https://github.com/eclipse-cdt-cloud/theia-trace-extension": {
+    "first_seen": "2026-11-23",
+    "last_score": 5.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "eclipse-cdt-cloud/theia-trace-extension"
+  },
+  "https://github.com/eclipse-cdt-cloud/timeline-chart": {
+    "first_seen": "2026-11-23",
+    "last_score": 3.7,
+    "status": "new",
+    "times_seen": 1,
+    "title": "eclipse-cdt-cloud/timeline-chart"
   },
   "https://github.com/google/timesketch": {
     "first_seen": "2026-11-09",
@@ -538,6 +587,20 @@
     "times_seen": 1,
     "title": "reflex-dev/reflex"
   },
+  "https://github.com/rengel-de/timeline": {
+    "first_seen": "2026-11-23",
+    "last_score": 2.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "rengel-de/timeline"
+  },
+  "https://github.com/rmariuzzo/react-chronos": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "rmariuzzo/react-chronos"
+  },
   "https://github.com/shichunlei/flutter_app": {
     "first_seen": "2026-11-16",
     "last_score": 269.0,
@@ -552,6 +615,13 @@
     "times_seen": 1,
     "title": "sinaptik-ai/pandas-ai"
   },
+  "https://github.com/snowPu/ngx-beautiful-charts": {
+    "first_seen": "2026-11-23",
+    "last_score": 5.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "snowPu/ngx-beautiful-charts"
+  },
   "https://github.com/sreegjl/timelines": {
     "first_seen": "2026-11-16",
     "last_score": 24.6,
@@ -565,6 +635,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "streamlit/streamlit"
+  },
+  "https://github.com/svenvc/ztimestamp": {
+    "first_seen": "2026-11-23",
+    "last_score": 1.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "svenvc/ztimestamp"
+  },
+  "https://github.com/tesselle/kairos": {
+    "first_seen": "2026-11-23",
+    "last_score": 1.7,
+    "status": "new",
+    "times_seen": 1,
+    "title": "tesselle/kairos"
   },
   "https://github.com/timelinize/timelinize": {
     "first_seen": "2026-11-09",
@@ -608,6 +692,13 @@
     "times_seen": 1,
     "title": "visjs/vis-timeline"
   },
+  "https://github.com/wenzhenl/wikitimeline": {
+    "first_seen": "2026-11-23",
+    "last_score": 5.7,
+    "status": "new",
+    "times_seen": 1,
+    "title": "wenzhenl/wikitimeline"
+  },
   "https://github.com/yotamberk/timeline-plus": {
     "first_seen": "2026-11-16",
     "last_score": 13.8,
@@ -649,6 +740,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Jerome Powell is stepping down as Fed chair. Explore his tenure with our interactive timeline - Inman Real Estate News"
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDQzdieGZvcjJLMVRNR1FPWTVkUDB1ZExvbV9BMDFDUTNHN0t0QWsyN2FESTZEMGwwQzMxUVYtRXJyRHJMeS02eGdlNS14UDVEZHlGbFdYUDhnd0E3LU1NVw?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline: Everything We Know About Russia and President Trump - BillMoyers.com"
   },
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWVXZPTS11TDRHLUEzWHI3Yy1EYWJ4b0tkTUE1a09FOHVYYTViRC1hT2RybDNNYjEzZWhveWN3LXZWR2djWGpDc2JIbEwzMW9XOXN4d0t2ekxnWUxtanJYQV9Xa2VWeDNiMkJwS25B?oc=5": {
     "first_seen": "2026-10-26",
@@ -713,6 +811,13 @@
     "times_seen": 1,
     "title": "Interactive Timeline: Susan Smith investigation - FOX Carolina News"
   },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYlUwc3p1ZTRIejNFcDZmdjU5S3NsSVVhTVFqQTZMSHlSc3RJZkZxOGx2NnEtMXdrMlhlby1OMWV3UU1idDVha2JTcVVSZHphNDcyZjh5MVE5eXAySFBhRHRTR2pqcUpWN1k0eXRRazEyMFpWRjh0ZHVjaVdlUzJVYk9uNFMzMkVNVl9QMzYta0k?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Hedwig and the Angry Inch Turns 20: An Interactive Timeline - Playbill"
+  },
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1NTak5yZzdEOENVM3ViSHpLaWctYWZMajFGaTdXSjNjNzBOU05qemhLbWFyZlFIU00wQ1l5cjNYT2ZaS3NYUVNzQVFDdUtMNWMzdmRhZ000ODh2ZkN6aWdlNWpLYm5YNHRKMEYtMTVaNFJ5OFk5Z3dfcV9wZFZhbG9Od2I3QzR6SlViUVl0djExQQ?oc=5": {
     "first_seen": "2026-10-26",
     "last_score": 4.0,
@@ -741,8 +846,29 @@
     "times_seen": 1,
     "title": "Murdaugh Murders: Interactive Timeline of Final Hours - FOX Carolina News"
   },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUxHM3FiaXBZMWdiTDVzcFVHSEdpZFRUVElsYkpmQWlZSzBjTUZXM2x4Yk5oMC1xbkZRME9JcDlhckdrWVBmMWV0RzhhVGNmZmxDalc0QnBsMGFZcnZPWW1EMGxmWEJPM1F5NzYtOFF6S1hKOTV6aVF4d0JNdG4wZ05GQ0I0QUo3U0otZFloN0IyQXVKSlE?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline - Federal Reserve (.gov)"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTTEwNDhaR04wQWRwNkQ4Skl4NzYtVC05VjdJWjNEOGROQmRXc1VkNHpyUHF5aW9yUEEyUmNYREFkZmhybGFic1AxbmJnLV9yWTB6dzlpX3FGSXd0U0ZuLUp1NkZSMTRxVEl5bnk3YmRjYVItTG5fNTZLMjBiQnpKODNlblNidng2Y2tjZ1YyaG1SVFA3TXc?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline - Federal Reserve (.gov)"
+  },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWjU3Q2JRZkVsVXlXRmlvQTFnb2ZBaFJSNGN5ekdncFFIX01NNFNITWVxYmdBLXNDdnFyQWFoRjFDOWVNWkdYVUZnRXF0YTZEU0liRFJCYlZRaTFJVkJoNGxNVkJXX3cxSmhNLU9UWlFXaVJXb25VMnoya21OYWVyRGU3ekhoZnBkdm10c0I3VnB2VEllOVE?oc=5": {
     "first_seen": "2026-11-16",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline - Federal Reserve (.gov)"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDJwbWZYb1FSdmlfeWlYOXEzaUtlZUJQZExfWUVCTHRMclRvNEZmWHkwdFhiTXk0VnlfRloweHhfVko4Wk5yem1zZ0hpMm5hNTRrNUZhdXJoY2owWHk3M0tEWkVSeEJsUTJlUEtvR19jSl81LVZnSWxQbVlqRDJxQ1IxMlRSLTZMcHJDeFZqOWF0WUFuVmc?oc=5": {
+    "first_seen": "2026-11-23",
     "last_score": 4.0,
     "status": "new",
     "times_seen": 1,
@@ -783,6 +909,13 @@
     "times_seen": 1,
     "title": "We launched the interactive timeline of Arda on elfenomeno.com - Elfenomeno.com"
   },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXlvNVp3WGxZbmlQbG9NVDd5Ykdidjd1QTAycURLVlV2d0NqRng5Q3JFbnpWYXF6WEFmcFE5cFgtMXV6a1Via0ZyRUxTeTl2WHdVQ3ZGaXFHZWFWdWJ5OUstM3hzenF6TU9hLTJiLU9aWWg4dC1IaEg0eTIzUHRPVE12ZVhXdmlZZVhVb0Y3MmhEQjNQazA3eXNOYjhLd094WTUyYWwwYURuUQ?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline: History of Immigration in America - KQED"
+  },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY3NTWTQ1SkZ3Zl9XNGNHVjBxbkFHdjJ3UzQ5WDNUM3FReHNCUXhJLUpSVmRUSkRjQmgyMFlBczg3enJhSmI0anBQRktUcG9ubjlHZVI5WkJtMHFzYktlMmVUTXg1UkJRY1BPWmZiMVZQbERQaGpLSlpLbC1OSjdNQ3gyXy1ubGl0dkdsRXpxLU1WWVR1Qzk0WnRuTlhVeTNORnhKdzBFX0VwQQ?oc=5": {
     "first_seen": "2026-11-09",
     "last_score": 4.0,
@@ -803,6 +936,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "Interactive timeline of all recorded CIA drone strikes - TBIJ"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLTYzMDV6VEhpNFNrX2lRYzRPREkwWTJjbzRLZEZJUS11cVNsSmExazB4MkxwYkE1NjhlcGNYNzAxRnVnUDJvZ0pGREd5NTZvX3B3empyZHVpRmNkYkNRckxuWG40NDdwallXRC05c1kxbTJEX3FrSGJEemJDek54UDlDQ3FnVG90RVpwdUxlR1p6OEdXU3dyc3NKSkRLWmZMN0pWR0drMmRYSUVCUXM2Yw?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "New Interactive Timeline and Map Allows You to Explore the History of World War II - American Battle Monuments Commissio"
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeHNsRGJKZzZTZmlHQ24tbzlieHF5UGc5eDlCT1VubVBudm5jUF84a3hUSElJXzI4S1REdzdjb3ZsX3lSQl9IZ1hIMVVuVzE2LVJFVHJabk5Fa2tLYjluaVVVM2Eta2pJMGpmbUtrTDVMclctYmV5RkFOcTRBT2tWOEJkSVhKM2J1MXA1bmdzSjJIeGpmRW9zeFRqY0pMYV82VkhzYXBwOFAtQWc5aGRBNkZn?oc=5": {
+    "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "15 Billion Years of History In One Completely Addictive, Interactive Timeline - Fast Company"
   },
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMXVfUmp3bURTTGgyYnZzUmN0eGV4VzBzWG4zV0t5VnZuRENYR1lSbUlkcmxGMmMzOE1WTGhIT1BRcEIwZWk2LWEyWVBDdy16eTlEamp3R3o4akJEdnp0eFRORURsRFQ0QXRJRUFXTWliX3M5LUY0dUFTV1M1MjJmWjdObHBZdG9lamN2UjFjS2FRT2VxMWducHlpbHpwZ25ndzdwWEFER2tuZjRRbk11S3JoRQ?oc=5": {
     "first_seen": "2026-11-16",
