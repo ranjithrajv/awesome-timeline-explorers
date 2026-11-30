@@ -20,6 +20,13 @@
     "times_seen": 1,
     "title": "Explore an interactive timeline of the world's biggest data breaches and hacks. . informationisbeautiful.net/visualizati"
   },
+  "https://bsky.app/profile/infosecbot.bsky.social/post/3n3kjrvr4wb2t": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Underrated research direction: just-in-time visualization of 1. Swarm dynamics (local & global) 2. Simulations human-age"
+  },
   "https://bsky.app/profile/insideukraine.bsky.social/post/3mx667octq22s": {
     "first_seen": "2026-10-19",
     "last_score": 38.0,
@@ -145,6 +152,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied reg"
+  },
+  "https://bsky.app/profile/insideukraine.bsky.social/post/3n34kkud42s22": {
+    "first_seen": "2026-11-30",
+    "last_score": 14.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Diagram/Visualization (Timeline): Presence of Ukrainian unmanned aerial vehicles (UAVs) in the airspace of the aggressor"
+  },
+  "https://bsky.app/profile/insideukraine.bsky.social/post/3n3djnh74ks2o": {
+    "first_seen": "2026-11-30",
+    "last_score": 18.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Diagram/Visualization (Timeline): Presence of Ukrainian unmanned aerial vehicles (UAVs) in the airspace of the aggressor"
   },
   "https://bsky.app/profile/kautious.com/post/3mzddbt3qhy25": {
     "first_seen": "2026-11-02",
@@ -272,6 +293,27 @@
     "times_seen": 1,
     "title": "\"Diagram/Visualization (Timeline): Presence of Ukrainian unmanned aerial vehicles (UAVs) in the airspace of the aggresso"
   },
+  "https://bsky.app/profile/the-hedgehog.bsky.social/post/3n33ndugu422y": {
+    "first_seen": "2026-11-30",
+    "last_score": 39.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\"Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied re"
+  },
+  "https://bsky.app/profile/the-hedgehog.bsky.social/post/3n3d66ajj5w2k": {
+    "first_seen": "2026-11-30",
+    "last_score": 17.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\"Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied re"
+  },
+  "https://bsky.app/profile/the-hedgehog.bsky.social/post/3n3fn646ook22": {
+    "first_seen": "2026-11-30",
+    "last_score": 43.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\"Diagram/Visualization (Timeline): Presence of Ukrainian drones in the airspace of the aggressor country and occupied re"
+  },
   "https://bsky.app/profile/thismagazine.bsky.social/post/3mxw4butx3k2a": {
     "first_seen": "2026-10-26",
     "last_score": 5.0,
@@ -335,6 +377,13 @@
     "times_seen": 1,
     "title": "IvanHerreraCasas/dynamic_timeline"
   },
+  "https://github.com/JR33D/ngx-chronology": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "JR33D/ngx-chronology"
+  },
   "https://github.com/JerryZLiu/Dayflow": {
     "first_seen": "2026-11-02",
     "last_score": 736.8,
@@ -348,6 +397,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "MiaoQichuan/new-litigation-visualization"
+  },
+  "https://github.com/Romelium/obsidian-easy-timeline": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Romelium/obsidian-easy-timeline"
   },
   "https://github.com/RyanFitzgerald/devportfolio": {
     "first_seen": "2026-11-02",
@@ -369,6 +425,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "academic/awesome-datascience"
+  },
+  "https://github.com/ajhenry/chronle.com": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ajhenry/chronle.com"
   },
   "https://github.com/alyssaxuu/motionity": {
     "first_seen": "2026-11-09",
@@ -454,6 +517,13 @@
     "times_seen": 1,
     "title": "eclipse-cdt-cloud/timeline-chart"
   },
+  "https://github.com/eclipse-cdt-cloud/vscode-trace-extension": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "eclipse-cdt-cloud/vscode-trace-extension"
+  },
   "https://github.com/google/timesketch": {
     "first_seen": "2026-11-09",
     "last_score": 344.6,
@@ -481,6 +551,27 @@
     "status": "new",
     "times_seen": 1,
     "title": "ilkeryilmaz/timelinejs"
+  },
+  "https://github.com/joaomessiah/archroen": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "joaomessiah/archroen"
+  },
+  "https://github.com/joeroe/chronologr": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "joeroe/chronologr"
+  },
+  "https://github.com/lsteinmann/datplot": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "lsteinmann/datplot"
   },
   "https://github.com/lukasmasuch/best-of-ml-python": {
     "first_seen": "2026-11-02",
@@ -580,6 +671,13 @@
     "times_seen": 1,
     "title": "prabhuignoto/react-chrono"
   },
+  "https://github.com/psaikali/wp-timeliner": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "psaikali/wp-timeliner"
+  },
   "https://github.com/reflex-dev/reflex": {
     "first_seen": "2026-10-26",
     "last_score": 2897.8,
@@ -600,6 +698,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "rmariuzzo/react-chronos"
+  },
+  "https://github.com/scollinselliott/eratosthenes": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "scollinselliott/eratosthenes"
   },
   "https://github.com/shichunlei/flutter_app": {
     "first_seen": "2026-11-16",
@@ -642,6 +747,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "svenvc/ztimestamp"
+  },
+  "https://github.com/tesselle/aion": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "tesselle/aion"
   },
   "https://github.com/tesselle/kairos": {
     "first_seen": "2026-11-23",
@@ -755,6 +867,13 @@
     "times_seen": 1,
     "title": "It\u2019s about time: bring history to life with interactive timelines \ud83d\udd70\ufe0f - Flourish"
   },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtdUlQVkQzRWg4b1JIYUkzTEdycm13Q0plZFU2bHU2TU9uZjYxUkdIbjZEV0o2MDYwSWRKUkFEbG1EekxNWC05SzJvaHhSS2dYcG4ycXBlM2RJMHhxU0pZZ2NSQjdvWWpwdmF1dGFyam7SAXZBVV95cUxPUHh6a2hrcTJLam4wNW8tQU1FT1lVTGI5TFRZcGpac0h1UzkxTnkzR0FzcXJ6bEFTVjVIU1czM2VnVU9VNUdfMEt5RWRqcnlOV3I4SkJOTWx2YThKV0gxai1iSUdZZFFPT0pPMG9CbHZzM3J4UGt3?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline | The Delphi Murders - Fox 59"
+  },
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UY0tPajVaQXZUdkNUcThhb0Y0Q3dkLTd4b29OTU1ZWFRLR0pxaUtPYlJIREQtblhfYkFvNkxRMDc2eUdSNUlQbHdUcDNuaFlMMHBnREEtdjVVcnlGMWJVWUVpeEM5Y2RlZWRfY2swMzdxcllMRk5r?oc=5": {
     "first_seen": "2026-11-02",
     "last_score": 4.0,
@@ -789,6 +908,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "The Federal Reserve and the Financial Crisis: Interactive Timeline - Federal Reserve (.gov)"
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNV2xZdlQ4U0lFaEpTd05ta2NhOTdac1RfWVZuUTI4OHE4Y1c5dTU4YUhwS19TYnJTVU1aT0dDMEt4QXQ3bi1fcnFscEF1VkVYUnFLX0ZzNHpQOGFZbkc1RmtKd2hOaEhoQXdVUXdIMVJUMjZoUEZtZHhiaVowdzdWbzZOZzZaUQ?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline: Rep. David Simpson - The Texas Tribune"
   },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUUNQYmgtT19UZVVXZ0hTOWdCTjNCcU1sd0lEOEJqam9xY0ZfREpvRVpuMDdIQThIcVJJZ3B4UExsTXVDVV8xVUhEc013WmJNTE5ucXRRRDc3M3NJbjljMXFVb0hRa3ptenJfUmxDZ2JScEJFaGJvdmZxQlJ2X3JySi1iQTVpbDjSAYwBQVVfeXFMTkpndklrTlVURG5FR3k4elNPbGxkYnJmOXRhZm1RV3d4UHlWeURlSE1RMUNaOFRBeUNDYnJ2MW1XNThnMVpUazFoc3dDY2lITzBZZFNwS245WDhFZ2ZkdW4wZjlERVV3QjNKZnNCelliRTFUc3FJUzlLdmJRVHVaRXI4V3hxTXVJekdIVzc?oc=5": {
     "first_seen": "2026-10-19",
@@ -846,8 +972,29 @@
     "times_seen": 1,
     "title": "Murdaugh Murders: Interactive Timeline of Final Hours - FOX Carolina News"
   },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNDBmaTJEQ0hIX3hVdkVsTWJ2aW5HcWxNSlNwaWROX2NtQmR6eXlzMTdkOHNNeGtzbi1sa3ZLbzlLTUdWbmJEN1dwSHA5NkFoVXhkZTJ6NUh3WnVfUnI0bUZLWEIyTG9rdDc0RFZ3c0w1RWtzalNkNGpwM1VfUkpfR0JWLXV4Q1ZMVTI4V2NxNHY4WkE?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline: Jerry Sandusky Sex Abuse Scandal - Onward State"
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHlWdkpGS2FybGFIWnFVUk5PektNSi13TE5ac1RWWm1uQjF0WXhONERGZGR5UWh4TS1rOEl6ZzJkMXdpRWNTWDhHZ0ZEeDFKUFlsR3dma1FoUUZNcWJmaXd0ZWtvT3Vzbms1Rm1nNGhYYlBUZ3RBMzlLRWg3R19pQU5Ja2FqWGZBM0dZOWlWaG9DcWk3?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "An Interactive Timeline of Human History According to Wikipedia - Hyperallergic"
+  },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUxHM3FiaXBZMWdiTDVzcFVHSEdpZFRUVElsYkpmQWlZSzBjTUZXM2x4Yk5oMC1xbkZRME9JcDlhckdrWVBmMWV0RzhhVGNmZmxDalc0QnBsMGFZcnZPWW1EMGxmWEJPM1F5NzYtOFF6S1hKOTV6aVF4d0JNdG4wZ05GQ0I0QUo3U0otZFloN0IyQXVKSlE?oc=5": {
     "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline - Federal Reserve (.gov)"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ3k2X2I2MVl3Ui1SNU9tRjBGWFNBaEdWOFFVcklwMktUam9Gbjc0emxPT2pHQlRMZERUYXVQZ3VfbEZCT2RaV0cwWU0zTTNOdUFPMnF5M0pfNDNwS1dfQzA0ZFZBemttWDhGRDExeTVnWmJMckx5YkFGUUNqVXgxb2tDaGc5V2t3d0hQclZXa2FGek1MV1E?oc=5": {
+    "first_seen": "2026-11-30",
     "last_score": 4.0,
     "status": "new",
     "times_seen": 1,
@@ -869,6 +1016,13 @@
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDJwbWZYb1FSdmlfeWlYOXEzaUtlZUJQZExfWUVCTHRMclRvNEZmWHkwdFhiTXk0VnlfRloweHhfVko4Wk5yem1zZ0hpMm5hNTRrNUZhdXJoY2owWHk3M0tEWkVSeEJsUTJlUEtvR19jSl81LVZnSWxQbVlqRDJxQ1IxMlRSLTZMcHJDeFZqOWF0WUFuVmc?oc=5": {
     "first_seen": "2026-11-23",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline - Federal Reserve (.gov)"
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHVkZDY0QTczT3JpeTlvbTR3NV9jc1Zub2JtWFZQQUxteGNtNWE1QVRnN0M2Njg2S0xYZm0zNVZMX1NjMk5qczNyQnZWZG4xNGRJWjAzeVBLbmVkU1NQRXQxWGJWeFkzc2M5MTZLZTNwcUNQSHlGSWY4bFVCXzk4T0otd2lKREVHSWl4LW9VX2VfU2pwRmc?oc=5": {
+    "first_seen": "2026-11-30",
     "last_score": 4.0,
     "status": "new",
     "times_seen": 1,
@@ -902,6 +1056,13 @@
     "times_seen": 1,
     "title": "Follow major platform developments with our interactive timeline - Columbia Journalism Review"
   },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEVHZ3ZDRDdKYVR3OGlxUE5wMHUzUDFwMmFhWFFPMnM0YTc3Smp4VlYzbDFtd3VIQ0xZcmdtd2syZ3NyQmxSMFRENjJXUEgySUNNanM2NUw3WlF3VTh2SVV2S0hSTkNfcTVBWDVjc2lsWW1JbVFQWGlrTkh2cDItbkF4MUxxNGxyQVdYTl91aE9Ib1hPNXpHeGpiWFgxaS1sbmc?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Interactive Timeline: Critical moments that led to social justice movement - FOX 11 Los Angeles"
+  },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ0JEZ3p2ZXY3M25WSlNyU1FHRTBuREpnSFQ5Vk5MbFJ5X1BpWTZmZGJTZDg4eFZvWVVWcjVhMER0SDB1SllBZjE0MWxkcms5QUlHQ1Q0Tk5vYlhMYk0tdFByanprZTlPNlZUampYTTZFUUJBOHAtd3A4LUNXaTRCc3dmNmkxalBRLXlnT2JVQ0hYUHVYcy00TkFVTnlNX1VQZ1dFYmc1Znhpdw?oc=5": {
     "first_seen": "2026-10-19",
     "last_score": 4.0,
@@ -929,6 +1090,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Clever Interactive Timeline Explains Avengers: Endgame Time-Traveling - Motion Picture Association"
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJjQ3g0T25nc2hjaHVLdWhuWEZIX1YwRmZ6elI1RmZjdVhpNlBPQWdZVk5ZNEJMaVdlWGZ0czl0N3pLdVN0ZHotU0FLUDFYc0YtSXhrLVFPWmVpZkpoU1c4eHczQTRFVzlaOVRwU0I0RlgxOWVzOGhRdGFPZHVqX2xOa0N4QzVQNE03bGxzVTNmVkEyRjY4R0ZzLVA5Z1AxdUVsVVlUZmJONEZHNENJZA?oc=5": {
+    "first_seen": "2026-11-30",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Women Entrepreneurs Are Creating Jobs: An Interactive Timeline - National Archives (.gov)"
   },
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUFh4MkFkNnBKYXg0d1F6TjBGeFFBcjhKR0ItckxQVmhDME5sRFJaZE9zbzBGZEZ3dWhNZTgtcWRBOTNhbllXRXJtN0xuY2IzUlFlOUJ6eG1FaktqR2U3ZURfeXE2aTlPOFhDTlJycUtxSlEyNU9IRXoxSko4WDdDUERPYUJSWUpuNXJ0THNlLVdmbGc4ckx4ejV4Z0ZoR2drLTNMVmo0Q1lwenYxYXFVMw?oc=5": {
     "first_seen": "2026-11-16",
