@@ -68,6 +68,8 @@ These websites recreate past media, maps, and digital experiences through intera
 
 - [Google Earth Timelapse](https://earthengine.google.com/timelapse/) 🎮🥽 - Interactive global satellite timelapse from 1984 to the present, with a time-slider for exploring four decades of planetary change.
 
+- [Interactive Map of Ancient Cyprus](https://www.ancientcyprus.com/map) 📝🎮 - Illustrated map of Cyprus stepped through ten thousand years: choose a period from the Epipalaeolithic to the Cypro-Archaic and see which settlements, cemeteries and sanctuaries were in use.
+
 ---
 
 ## Media Archives
